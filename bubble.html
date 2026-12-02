@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bubble Sort - Sorting Adventure</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="header">
+    <div>
+        <h1>⚡ Sorting Adventure</h1>
+        <p>Learn Algorithms Through Play!</p>
+    </div>
+    <div class="xp-box">⭐ XP <strong id="xp">0</strong></div>
+</header>
+
+<main class="container">
+    <a class="back-link" href="index.html">← Kembali ke Dashboard</a>
+
+    <section class="intro">
+        <span class="level">LEVEL 01</span>
+        <h2>Bubble Sort Challenge</h2>
+        <p>Urutkan angka dari yang terkecil hingga terbesar!</p>
+    </section>
+
+    <section class="game-card">
+        <div class="game-info">
+            <div><small>ALGORITHM</small><h3>Bubble Sort</h3></div>
+            <div><small>STATUS</small><h3 id="status">Ready</h3></div>
+        </div>
+
+        <div id="numbers" class="numbers"></div>
+
+        <div class="legend">
+            <span class="blue">● Data</span>
+            <span class="yellow">● Comparing</span>
+            <span class="green">● Sorted</span>
+        </div>
+
+        <div class="explanation">
+            <h3>💡 Algorithm Explanation</h3>
+            <p id="explanation">Tekan Start untuk memulai simulasi.</p>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">▶ Start</button>
+            <button id="nextBtn">⏭ Next Step</button>
+            <button id="resetBtn">↻ Reset</button>
+            <button id="randomBtn">🎲 Random</button>
+        </div>
+
+        <div class="progress-area">
+            <div class="progress-info">
+                <span>Learning Progress</span>
+                <span id="progressText">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <small>Comparisons</small>
+            <h2 id="comparisons">0</h2>
+        </div>
+        <div class="stat-card">
+            <small>Swaps</small>
+            <h2 id="swaps">0</h2>
+        </div>
+        <div class="stat-card">
+            <small>XP Earned</small>
+            <h2 id="earned">0</h2>
+        </div>
+    </section>
+
+    <section class="result" id="result">
+        <h2>🏆 Challenge Completed!</h2>
+        <p>Kamu berhasil menyelesaikan Bubble Sort!</p>
+        <a class="back-link" href="index.html">Kembali ke Dashboard →</a>
+    </section>
+</main>
+
+<footer>Sorting Adventure © 2026</footer>
+<script src="bubble.js"></script>
+</body>
+</html>
